@@ -1,0 +1,41 @@
+provider_id,provider_type,state
+PRV001,Pharmacy,IL
+PRV002,Clinic,NY
+PRV003,Imaging Centre,FL
+PRV004,Skilled Nursing,GA
+PRV005,Hospital,OH
+PRV006,Imaging Centre,OH
+PRV007,Pharmacy,TX
+PRV008,Pharmacy,CA
+PRV009,Hospital,GA
+PRV010,Clinic,GA
+PRV011,Clinic,NY
+PRV012,Imaging Centre,GA
+PRV013,Skilled Nursing,GA
+PRV014,Pharmacy,CA
+PRV015,Clinic,IL
+PRV016,Hospital,CA
+PRV017,Skilled Nursing,FL
+PRV018,Hospital,OH
+PRV019,Pharmacy,OH
+PRV020,Skilled Nursing,TX
+PRV021,Pharmacy,GA
+PRV022,Clinic,FL
+PRV023,Imaging Centre,GA
+PRV024,Imaging Centre,TX
+PRV025,Pharmacy,GA
+PRV026,Hospital,GA
+PRV027,Clinic,GA
+PRV028,Hospital,OH
+PRV029,Hospital,NY
+PRV030,Skilled Nursing,OH
+PRV031,Skilled Nursing,FL
+PRV032,Imaging Centre,GA
+PRV033,Clinic,NY
+PRV034,Clinic,NY
+PRV035,Clinic,NY
+PRV036,Hospital,NY
+PRV037,Hospital,TX
+PRV038,Clinic,TX
+PRV039,Hospital,FL
+PRV040,Skilled Nursing,TX

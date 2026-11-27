@@ -1,0 +1,8 @@
+carc_code,denial_reason,denied_claims,total_billed,percentage
+CO-197,Prior auth / precertification absent,120,247276.46,28.436018957345972
+CO-16,Claim lacks required information,84,210706.65,19.90521327014218
+CO-11,Diagnosis inconsistent with procedure,59,133653.14,13.981042654028435
+CO-27,Coverage terminated at date of service,53,214955.07,12.559241706161137
+CO-18,Duplicate claim,40,122109.34,9.47867298578199
+CO-50,Not medically necessary,38,104136.49,9.004739336492891
+CO-29,Timely filing limit exceeded,28,132101.75,6.6350710900473935

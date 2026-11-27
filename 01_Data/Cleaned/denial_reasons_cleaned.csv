@@ -1,0 +1,8 @@
+carc_code,denial_reason,category,fixable_at_intake
+CO-197,Prior auth / precertification absent,Authorization,Y
+CO-16,Claim lacks required information,Front-end data,Y
+CO-27,Coverage terminated at date of service,Eligibility,Y
+CO-18,Duplicate claim,Billing,Y
+CO-29,Timely filing limit exceeded,Billing,N
+CO-11,Diagnosis inconsistent with procedure,Coding,Y
+CO-50,Not medically necessary,Clinical,N
